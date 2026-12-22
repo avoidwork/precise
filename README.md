@@ -1,5 +1,3 @@
-
-
 # precise
 
 Nanosecond-precision timer for Node.js using `process.hrtime.bigint()`.
